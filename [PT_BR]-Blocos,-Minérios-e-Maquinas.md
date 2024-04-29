@@ -103,7 +103,7 @@
 
 ### Photonita Infuser
 [![Exemple Image](https://placehold.co/300)]()
-> **Descrição**: A Photonita Infuser itiliza **medições quanticas** precisas para infudir meterias com energia fotônica, auxiliando na construção de materias para construção de dispositivos de energia solar, sistemas de iluminação e criação de formas de armazenamento de energia de alta eficiência. <br/>
+> **Descrição**: A Photonita Infuser utiliza **medições quanticas** precisas para infudir meterias com energia fotônica, auxiliando na construção de materias para construção de dispositivos de energia solar, sistemas de iluminação e criação de formas de armazenamento de energia de alta eficiência. <br/>
 > **Coloração**: Amarelo-brilhante com detalhes em laranja.
 
 > [!NOTE]
